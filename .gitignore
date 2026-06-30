@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Python (if iris_classifier.py / venv added)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Misc
+*.log
